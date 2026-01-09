@@ -1,0 +1,111 @@
+INFO [2026-01-08 14:07:19] ========================================
+INFO [2026-01-08 14:07:19]    SINGLE-CELL RNA-SEQ PIPELINE START   
+INFO [2026-01-08 14:07:19] ========================================
+INFO [2026-01-08 14:07:19] ===== Session Information =====
+INFO [2026-01-08 14:07:19] R version: R version 4.3.1 (2023-06-16)
+INFO [2026-01-08 14:07:19] Platform: x86_64-conda-linux-gnu
+INFO [2026-01-08 14:07:19] Running on: orsalia
+INFO [2026-01-08 14:07:19] User: orsalia
+INFO [2026-01-08 14:07:19] ===============================
+INFO [2026-01-08 14:07:19] Initializing pipeline environment
+INFO [2026-01-08 14:07:19] Created directory: ./results
+INFO [2026-01-08 14:07:19] Created directory: ./temp
+INFO [2026-01-08 14:07:19] Created directory: ./results/plots
+INFO [2026-01-08 14:07:19] Created directory: ./results/tables
+INFO [2026-01-08 14:07:19] Created directory: ./results/objects
+SUCCESS [2026-01-08 14:07:19] Pipeline environment initialized
+INFO [2026-01-08 14:07:19] Loading required packages
+ERROR [2026-01-08 14:07:20] Package not available: SeuratWrappers
+INFO [2026-01-08 14:12:15] ========================================
+INFO [2026-01-08 14:12:15]    SINGLE-CELL RNA-SEQ PIPELINE START   
+INFO [2026-01-08 14:12:15] ========================================
+INFO [2026-01-08 14:12:15] ===== Session Information =====
+INFO [2026-01-08 14:12:15] R version: R version 4.3.1 (2023-06-16)
+INFO [2026-01-08 14:12:15] Platform: x86_64-conda-linux-gnu
+INFO [2026-01-08 14:12:15] Running on: orsalia
+INFO [2026-01-08 14:12:15] User: orsalia
+INFO [2026-01-08 14:12:15] ===============================
+INFO [2026-01-08 14:12:15] Initializing pipeline environment
+SUCCESS [2026-01-08 14:12:15] Pipeline environment initialized
+INFO [2026-01-08 14:12:15] Loading required packages
+ERROR [2026-01-08 14:12:16] Package not available: monocle3
+INFO [2026-01-09 07:07:11] ========================================
+INFO [2026-01-09 07:07:11]    SINGLE-CELL RNA-SEQ PIPELINE START   
+INFO [2026-01-09 07:07:11] ========================================
+INFO [2026-01-09 07:07:11] ===== Session Information =====
+INFO [2026-01-09 07:07:11] R version: R version 4.3.1 (2023-06-16)
+INFO [2026-01-09 07:07:11] Platform: x86_64-conda-linux-gnu
+INFO [2026-01-09 07:07:11] Running on: orsalia
+INFO [2026-01-09 07:07:11] User: orsalia
+INFO [2026-01-09 07:07:11] ===============================
+INFO [2026-01-09 07:07:11] Initializing pipeline environment
+SUCCESS [2026-01-09 07:07:11] Pipeline environment initialized
+INFO [2026-01-09 07:07:11] Loading required packages
+ERROR [2026-01-09 07:07:12] Package not available: Nebulosa
+INFO [2026-01-09 07:11:07] ========================================
+INFO [2026-01-09 07:11:07]    SINGLE-CELL RNA-SEQ PIPELINE START   
+INFO [2026-01-09 07:11:07] ========================================
+INFO [2026-01-09 07:11:07] ===== Session Information =====
+INFO [2026-01-09 07:11:07] R version: R version 4.3.1 (2023-06-16)
+INFO [2026-01-09 07:11:07] Platform: x86_64-conda-linux-gnu
+INFO [2026-01-09 07:11:07] Running on: orsalia
+INFO [2026-01-09 07:11:07] User: orsalia
+INFO [2026-01-09 07:11:07] ===============================
+INFO [2026-01-09 07:11:07] Initializing pipeline environment
+SUCCESS [2026-01-09 07:11:07] Pipeline environment initialized
+INFO [2026-01-09 07:11:07] Loading required packages
+ERROR [2026-01-09 07:11:09] Package not available: extrafont
+INFO [2026-01-09 07:12:38] ========================================
+INFO [2026-01-09 07:12:38]    SINGLE-CELL RNA-SEQ PIPELINE START   
+INFO [2026-01-09 07:12:38] ========================================
+INFO [2026-01-09 07:12:38] ===== Session Information =====
+INFO [2026-01-09 07:12:38] R version: R version 4.3.1 (2023-06-16)
+INFO [2026-01-09 07:12:38] Platform: x86_64-conda-linux-gnu
+INFO [2026-01-09 07:12:38] Running on: orsalia
+INFO [2026-01-09 07:12:38] User: orsalia
+INFO [2026-01-09 07:12:38] ===============================
+INFO [2026-01-09 07:12:38] Initializing pipeline environment
+SUCCESS [2026-01-09 07:12:38] Pipeline environment initialized
+INFO [2026-01-09 07:12:38] Loading required packages
+SUCCESS [2026-01-09 07:12:39] Loaded 19 packages
+INFO [2026-01-09 07:12:39] Enabled parallel processing with 31 workers
+INFO [2026-01-09 07:12:39] ===== STAGE 1: DATA LOADING =====
+INFO [2026-01-09 07:12:39] ========== LOADING ALL DATA ==========
+INFO [2026-01-09 07:12:39] ===== Loading Setdb1KO Condition =====
+INFO [2026-01-09 07:12:39] Loading replicates for condition: Setdb1KO
+INFO [2026-01-09 07:12:39] Loading 10X data from: /media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/KO1_rep1/
+INFO [2026-01-09 07:12:50] Validated Seurat object: 3681 cells, 15620 features
+SUCCESS [2026-01-09 07:12:50] Loaded Setdb1KO A: 3681 cells, 15620 features
+INFO [2026-01-09 07:12:50] Loading 10X data from: /media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/KO1_rep2/
+INFO [2026-01-09 07:13:02] Validated Seurat object: 12802 cells, 16209 features
+SUCCESS [2026-01-09 07:13:02] Loaded Setdb1KO B: 12802 cells, 16209 features
+SUCCESS [2026-01-09 07:13:02] Loaded 2 replicates for Setdb1KO
+INFO [2026-01-09 07:13:02] Merging 2 replicates for Setdb1KO
+INFO [2026-01-09 07:13:03] Validated Seurat object: 16483 cells, 16548 features
+SUCCESS [2026-01-09 07:13:03] Merged object: 16483 cells, 16548 features
+INFO [2026-01-09 07:13:03] ===== Condition Loading Complete =====
+INFO [2026-01-09 07:13:03] ===== Loading Lgr5Cre Condition =====
+INFO [2026-01-09 07:13:03] Loading replicates for condition: Lgr5Cre
+INFO [2026-01-09 07:13:03] Loading 10X data from: /media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/WT_rep1/
+INFO [2026-01-09 07:13:11] Validated Seurat object: 6509 cells, 15802 features
+SUCCESS [2026-01-09 07:13:11] Loaded Lgr5Cre A: 6509 cells, 15802 features
+INFO [2026-01-09 07:13:11] Loading 10X data from: /media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/WT_rep2/
+INFO [2026-01-09 07:13:21] Validated Seurat object: 7647 cells, 15750 features
+SUCCESS [2026-01-09 07:13:21] Loaded Lgr5Cre B: 7647 cells, 15750 features
+SUCCESS [2026-01-09 07:13:21] Loaded 2 replicates for Lgr5Cre
+INFO [2026-01-09 07:13:21] Merging 2 replicates for Lgr5Cre
+INFO [2026-01-09 07:13:21] Validated Seurat object: 14156 cells, 16350 features
+SUCCESS [2026-01-09 07:13:21] Merged object: 14156 cells, 16350 features
+INFO [2026-01-09 07:13:21] ===== Condition Loading Complete =====
+INFO [2026-01-09 07:13:21] Data loading summary:
+INFO [2026-01-09 07:13:21]   Setdb1KO: 16483 cells, 16548 features
+INFO [2026-01-09 07:13:21]   Wildtype: 14156 cells, 16350 features
+SUCCESS [2026-01-09 07:13:21] ========== DATA LOADING COMPLETE ==========
+INFO [2026-01-09 07:13:21] ===== STAGE 2: DOUBLET DETECTION =====
+INFO [2026-01-09 07:13:21] ===== Processing doublets for Setdb1KO =====
+INFO [2026-01-09 07:13:21] Running DoubletFinder (rate=0.069)
+ERROR [2026-01-09 07:13:22] 
+========================================
+ERROR [2026-01-09 07:13:22]    PIPELINE FAILED
+ERROR [2026-01-09 07:13:22]    Error: The total size of the 6 globals exported for future expression (‘FUN()’) is 2.47 GiB. This exceeds the maximum allowed size 500.00 MiB per by R option "future.globals.maxSize". This limit is set to protect against transfering too large objects to parallel workers by mistake, which may not be intended and could be costly. See help("future.globals.maxSize", package = "future") for further explainations and how to adjust or remove this threshold The three largest globals are ‘FUN’ (2.37 GiB of class ‘function’), ‘object’ (105.08 MiB of class ‘S4’) and ‘chunk.points’ (634 bytes of class ‘numeric’)
+ERROR [2026-01-09 07:13:22] ========================================

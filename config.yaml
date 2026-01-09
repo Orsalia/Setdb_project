@@ -1,0 +1,145 @@
+# Single-Cell RNA-seq Analysis Configuration
+# Project: Lgr5Cre SETDB1 Knockout Study
+
+project:
+  name: "Lgr5Cre_SETDB1KO"
+  seed: 7
+  output_dir: "./results"
+  temp_dir: "./temp"
+
+data:
+  setdb1ko:
+    replicate_a: "/media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/KO1_rep1/"
+    replicate_b: "/media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/KO1_rep2/"
+  
+  wildtype:
+    replicate_a: "/media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/WT_rep1/"
+    replicate_b: "/media/orsalia/CORSAIR/SLAM/Setbp1/GSE279796_RAW/WT_rep2/"
+
+qc:
+  min_cells: 3
+  min_features: 200
+  max_features: 4000
+  max_mt_percent: 5
+  max_counts: 18000
+
+doublet_finder:
+  pn: 0.25
+  pk: 0.09
+  setdb1ko_rate: 0.069
+  wildtype_rate: 0.057
+
+normalization:
+  method: "LogNormalize"
+  scale_factor: 10000
+
+feature_selection:
+  method: "vst"
+  n_features: 2000
+
+dimensionality:
+  n_pcs: 10
+  umap_dims: 9
+
+clustering:
+  resolution: 0.5
+
+cell_types:
+  annotations:
+    "0": "Stem I"
+    "1": "Stem II"
+    "2": "Progenitor I"
+    "3": "Stem III"
+    "4": "Goblet III"
+    "5": "Ent.Immature"
+    "6": "Progenitor II"
+    "7": "Goblet I"
+    "8": "Ent.Immature"
+    "9": "Enteroendocrine I"
+    "10": "Tuft"
+    "11": "Paneth"
+    "12": "Ent.Mature"
+    "13": "Enteroendocrine II"
+    "14": "Goblet II"
+    "15": "Unclassified"
+  
+  order:
+    - "Stem I"
+    - "Stem II"
+    - "Stem III"
+    - "Progenitor I"
+    - "Progenitor II"
+    - "Ent.Immature"
+    - "Ent.Mature"
+    - "Goblet I"
+    - "Goblet II"
+    - "Goblet III"
+    - "Paneth"
+    - "Tuft"
+    - "Enteroendocrine I"
+    - "Enteroendocrine II"
+    - "Unclassified"
+
+markers:
+  stem:
+    - "Ascl2"
+    - "Axin2"
+    - "Bex1"
+    - "Gkn3"
+    - "Hes1"
+    - "Igfbp4"
+    - "Lgr5"
+    - "Olfm4"
+    - "Prom1"
+    - "Slc12a2"
+  
+  progenitor:
+    - "Stmn1"
+    - "Tubb5"
+    - "Aurka"
+    - "Birc5"
+    - "Ccna2"
+    - "Ccnb1"
+    - "Ccnb2"
+    - "Cdc20"
+    - "Cdkn2d"
+    - "Cdkn3"
+  
+  enterocyte:
+    - "Aldob"
+    - "Alpi"
+    - "Apoa1"
+    - "Apoa4"
+    - "Fabp1"
+    - "Fabp6"
+  
+  goblet:
+    - "Agr2"
+    - "Atoh1"
+    - "Muc2"
+    - "Spdef"
+    - "Spink4"
+    - "Tff3"
+  
+  paneth:
+    - "Defa17"
+    - "Defa21"
+    - "Defa22"
+    - "Defa24"
+    - "Lyz1"
+    - "Mmp7"
+
+trajectory:
+  start_cluster: "Stem I"
+  n_candidates: 200
+
+differential_expression:
+  logfc_threshold: 0.37
+  min_pct: 0.25
+  only_pos: true
+
+visualization:
+  font_family: "FreeSerif"
+  color_palettes:
+    condition: ["green3", "red2"]
+    cell_types: ["darkslategray3", "deepskyblue3", "dodgerblue4", "darkolivegreen3", "seagreen4", "navajowhite2", "navajowhite3", "sandybrown", "salmon1", "salmon3", "firebrick2", "pink2", "plum3", "orchid3", "orangered4"]
